@@ -1,1 +1,1 @@
-Welcome to the Exana wiki!
+ビルド方法は[こちら](https://github.com/ryo628/Exana/wiki/How-To-Bulid)を見てください
