@@ -1,9 +1,9 @@
-1. リポジトリトップで  
+1.  リポジトリトップで  
 ```
 $ source init.sh
 ```  
   
-2. DynamoRIOによるmemory trace dump fileの作成
+2.  DynamoRIOによるmemory trace dump fileの作成
 ```
 $ bash runmem.sh $目的のプログラム$
 ```  
@@ -16,7 +16,7 @@ CMakeLists.txt  dynamorio  lib      memtrace.a.out.427252.0000.log  runmem.sh
 ```
   
 
-3. Exanaによるキャッシュトレースを行う
+3.  Exanaによるキャッシュトレースを行う
 ```
 $ build/src/Exana -o c2sim -c full -f $さっきのログファイル$
 ```
